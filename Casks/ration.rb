@@ -1,6 +1,6 @@
 cask "ration" do
-  version "0.1.1"
-  sha256 "40c0cd156f571562f1e1deab0e1267540cd02ecee87ca969addd191b2cd7402a"
+  version "0.1.2"
+  sha256 "06d71876bf125924cd6650813ddb925e132306792269673d8759c0cea120954c"
 
   url "https://github.com/solodynamo/Ration/releases/download/v#{version}/Ration.dmg"
   name "Ration"
