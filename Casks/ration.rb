@@ -7,7 +7,7 @@ cask "ration" do
   desc "Menu-bar usage monitor for Claude Code"
   homepage "https://github.com/solodynamo/Ration"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "Ration.app"
 
